@@ -297,6 +297,48 @@
           "slug": "u3-review1",
           "title": "1~8차시 복습",
           "label": "다시 풀기"
+        },
+        {
+          "code": "09-10",
+          "kind": "lesson",
+          "slug": "u3-9-10",
+          "title": "광복과 정부 수립",
+          "label": "9~10차시"
+        },
+        {
+          "code": "11",
+          "kind": "lesson",
+          "slug": "u3-11",
+          "title": "광복 후 달라진 생활",
+          "label": "11차시"
+        },
+        {
+          "code": "12",
+          "kind": "lesson",
+          "slug": "u3-12",
+          "title": "6·25 전쟁",
+          "label": "12차시"
+        },
+        {
+          "code": "13",
+          "kind": "lesson",
+          "slug": "u3-13",
+          "title": "전쟁이 바꾼 삶",
+          "label": "13차시"
+        },
+        {
+          "code": "09-13",
+          "kind": "review",
+          "slug": "u3-review2",
+          "title": "9~13차시 복습",
+          "label": "다시 풀기"
+        },
+        {
+          "code": "14",
+          "kind": "lesson",
+          "slug": "u3-14",
+          "title": "단원 마무리",
+          "label": "14차시"
         }
       ]
     }
