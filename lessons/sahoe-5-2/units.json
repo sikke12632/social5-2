@@ -242,6 +242,63 @@
           "label": "14차시"
         }
       ]
+    },
+    {
+      "id": "u3",
+      "order": 3,
+      "label": "3",
+      "title": "식민 통치와 저항, 전쟁이 바꾼 사회와 생활",
+      "lessons": [
+        {
+          "code": "01",
+          "kind": "lesson",
+          "slug": "u3-1",
+          "title": "단원 열기",
+          "label": "1차시"
+        },
+        {
+          "code": "02",
+          "kind": "lesson",
+          "slug": "u3-2",
+          "title": "일제의 침략과 저항",
+          "label": "2차시"
+        },
+        {
+          "code": "03-04",
+          "kind": "lesson",
+          "slug": "u3-3-4",
+          "title": "일제 강점기에 겪은 일",
+          "label": "3~4차시"
+        },
+        {
+          "code": "05-06",
+          "kind": "lesson",
+          "slug": "u3-5-6",
+          "title": "나라를 되찾으려는 노력",
+          "label": "5~6차시"
+        },
+        {
+          "code": "07",
+          "kind": "lesson",
+          "slug": "u3-7",
+          "title": "일제 강점기의 생활",
+          "label": "7차시"
+        },
+        {
+          "code": "08",
+          "kind": "lesson",
+          "slug": "u3-8",
+          "title": "더 나은 세상을 위한 노력",
+          "label": "8차시"
+        },
+        {
+          "code": "01-08",
+          "kind": "review",
+          "slug": "u3-review1",
+          "title": "1~8차시 복습",
+          "label": "다시 풀기"
+        }
+      ]
     }
   ]
 }

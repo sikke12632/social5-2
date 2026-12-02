@@ -278,6 +278,11 @@
         "ghost": false
       },
       {
+        "label": "3단원 시작하기",
+        "href": "../u3/01.html",
+        "ghost": true
+      },
+      {
         "label": "처음 화면으로",
         "href": "../index.html",
         "ghost": true
